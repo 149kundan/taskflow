@@ -13,7 +13,7 @@
     "jsx": "react-jsx",
     "strict": true,
     "noUnusedLocals": false,
-    "ignoreDeprecations": "5.0",
+    "ignoreDeprecations": "6.0",
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true,
     "baseUrl": ".",
