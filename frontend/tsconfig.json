@@ -13,12 +13,12 @@
     "jsx": "react-jsx",
     "strict": true,
     "noUnusedLocals": false,
-    "ignoreDeprecations": "6.0",
+    
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true,
-    "baseUrl": ".",
+    
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["./src/*"]
     }
   },
   "include": ["src"],
